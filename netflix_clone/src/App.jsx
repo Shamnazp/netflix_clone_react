@@ -1,15 +1,23 @@
+import Footer from "./component/Footer"
 import Nav from "./component/Nav"
+import Questions from "./component/Questions"
+import Reasons from "./component/Reasons"
+import Subscription from "./component/Subscription"
 import Trends from "./component/Trends"
 
-const App = ()=>{
-  return(
-      <>
-
+const App = () => {
+  return (
+    <>
       <div className="bg-black text-white">
         <Nav />
-      <Trends/>
+        <Trends />
+        <Reasons />
+        <Questions />
+        <Subscription />
+        <Footer/>
+    
       </div>
-      </>
+    </>
   )
 }
 export default App
