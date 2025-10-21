@@ -9,7 +9,6 @@ const Footer = () => {
   ]
 
   return (
-
     <div className="bg-black text-[14px] text-gray-400 px-40 py-10 ">
       <div className="mb-5">
         Questions? Call 000-800-919-1743
@@ -53,7 +52,7 @@ const Footer = () => {
         <p>Netflix India</p>
       </div>
       <div className='mt-3'>
-        This page is protected by Google reCAPTCHA to ensure you're not a bot.   
+        This page is protected by Google reCAPTCHA to ensure you're not a bot.
         <span className='text-blue-950 font-bold'>  Learn more.</span>
       </div>
     </div>
